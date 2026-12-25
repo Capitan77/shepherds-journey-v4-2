@@ -1,0 +1,45 @@
+SHEPHERD'S JOURNEY — V4.2
+Capítulo 01: La granja al amanecer
+Concepto y dirección artística: Ismael. Protagonista: Thorfinn.
+
+CÓMO JUGAR
+1. Descomprime el ZIP completo en una carpeta nueva.
+2. Abre index.html en un navegador moderno (no necesitas instalar nada).
+   También puedes usar Live Server desde Visual Studio Code.
+3. Pulsa Comenzar viaje para habilitar el audio.
+4. Espacio / ↑ = saltar; ↓ mantenida = agacharse; F = ladrar; Esc = pausa.
+   En el móvil, utiliza los botones táctiles. La pantalla ampliada conserva la proporción del escenario.
+
+V4.2 — CAMBIOS
+- Se conserva la base de V3.6: paisaje parallax, diseños, audio original, volumen, controles táctiles, pantalla ampliada, estadísticas y guardado local.
+- El oso posee relojes independientes para sus estados y fotogramas: preparación, rugido, ataque, recuperación, carrera y agotamiento. Vuelve a correr mientras los proyectiles siguen avanzando.
+- Jabalíes, cuervos y lobos entran animados desde fuera del encuadre. Preparan el ataque, atacan y se recuperan. Tras superar el encuentro salen naturalmente; no desaparecen junto al jugador.
+- El lobo se ahuyenta con el ladrido; el jabalí se evita saltando; el cuervo se evita agachándose. No se agregan controles.
+- Cuatro huesos dorados permiten recuperar una vida (máximo tres), con el mismo audio de las huellas, partículas y brillo del indicador. Si la vida está completa, suman 100 puntos.
+- Recorrido manual comprimido al 80% del anterior y velocidad progresiva de 275 a 400 unidades/s, con avisos adaptados a la velocidad. Duración simulada: cerca de 2:50 de juego más la escena final; varía según errores y acciones del jugador.
+- El barro se dibuja siguiendo la altura de la superficie a lo largo de toda su anchura.
+- Portada: Ismael de pie saluda al jugador junto a Thorfinn, con el nuevo ciclo aprobado y los puntos de apoyo alineados. Se alternan 14 de las 16 poses; se omiten dos poses que introducían cruces de brazos o contacto ambiguo. Reencuentro: las 16 poses aprobadas se reproducen en el mismo punto del terreno, con escala fija y una sola bandera. Derrota: tropiezo cómico, vuelta patas arriba y pose sentada antes de los resultados.
+- Nuevos ciclos de 12 fotogramas para los cuatro enemigos, con los ataques y expresiones originales compatibles. Se reutilizan poses de movimiento para las transiciones y cargas cuando las hojas nuevas solo contienen locomoción.
+- Heno rodante y hueso: ocho fotogramas nuevos por recurso, aislados mediante el canal alfa.
+- Las capas de parallax se componen como texturas continuas reflejadas, evitando las líneas por uniones fraccionarias.
+
+ESTRUCTURA
+index.html: interfaz
+style.css: diseño y responsive
+engine.js: reglas y simulación determinista
+data.js: animaciones y terreno
+game.js: renderizado Canvas, controles, efectos y menús
+audio.js: sistema de audio
+assets/: ilustraciones y audio local
+tests/: pruebas automatizadas
+
+PRUEBAS
+Con Node.js 18 o superior (solo para ejecutar las pruebas):
+  node --test tests/*.cjs
+29 pruebas automatizadas superadas. Recorrido completo simulado con 3 vidas, 100% de cultivos y derrota del oso. Se comprobó en Chromium el HTML autocontenido, el inicio de la música, la nueva portada, la escena de la meta y el reencuentro; no hubo errores JavaScript. La bandera y las coordenadas de cámara se mantuvieron constantes durante la escena final. Se verificó que el lienzo conservó exactamente su posición y tamaño al pasar de juego a cinemática en 414×896 px, y se revisó la vista horizontal 896×414 px. El entorno bloquea la navegación file://, por lo que las comprobaciones visuales se hicieron con el HTML autocontenido cargado en el navegador. Los archivos de audio originales y demás recursos se conservan. No se ha probado en un iPhone físico.
+
+LIMITACIONES
+Los sprites nuevos se extrajeron de las hojas aprobadas con transparencia alfa y lienzos de dimensiones constantes. Las hojas generadas pueden presentar ligeras diferencias anatómicas o de textura entre poses; la escala de reproducción es fija, no se ajusta por separado a cada silueta. Se conservaron los ataques originales compatibles y se reutilizaron poses de carrera y vuelo para algunas transiciones. La escena final utiliza la bandera triangular original del juego. Se retiraron del atlas los duplicados de bandera y el fondo de césped; los personajes están anclados al punto de encuentro. El encuentro reduce la velocidad únicamente al concluir el jefe. Las ilustraciones proceden de hojas de resolución limitada; no se garantiza que sean idénticas entre sí ni que no queden residuos mínimos de recorte. La animación del ladrido hacia atrás sigue siendo el efecto visual original. El ajuste de dificultad es una primera propuesta validada por simulación, no una garantía de que cada persona pueda completar el nivel. Los audios aportados por el usuario requieren comprobar sus permisos de uso y redistribución antes de publicar en un repositorio público. No se ha cambiado ningún repositorio de GitHub.
+
+PUBLICACIÓN
+Crea un repositorio nuevo o actualiza uno existente. Sube el contenido de esta carpeta, manteniendo todas las rutas. index.html debe estar en la raíz. GitHub Pages: Settings > Pages > main > /(root). Para evitar el límite de 100 archivos por subida web, usa Git o GitHub Desktop, o sube las carpetas de assets por grupos de menos de 100 archivos conservando sus subcarpetas. La carpeta tests es opcional para jugar, recomendable para el portafolio.
