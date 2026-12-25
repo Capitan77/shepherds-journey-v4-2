@@ -1,0 +1,198 @@
+TAP version 13
+# Subtest: volumen general afecta música y moneda; volúmenes independientes
+ok 1 - volumen general afecta música y moneda; volúmenes independientes
+  ---
+  duration_ms: 2.202072
+  type: 'test'
+  ...
+# Subtest: monedas consecutivas tienen voces independientes y pausa
+ok 2 - monedas consecutivas tienen voces independientes y pausa
+  ---
+  duration_ms: 0.539797
+  type: 'test'
+  ...
+# Subtest: AudioBuffer directo conserva señal y ganancia sin MediaElementSource
+ok 3 - AudioBuffer directo conserva señal y ganancia sin MediaElementSource
+  ---
+  duration_ms: 5.660629
+  type: 'test'
+  ...
+# Subtest: pausa y continuación conservan posición de música; cambio al oso
+ok 4 - pausa y continuación conservan posición de música; cambio al oso
+  ---
+  duration_ms: 1.092414
+  type: 'test'
+  ...
+# Subtest: reiniciar durante la decodificación no reproduce una pista cancelada
+ok 5 - reiniciar durante la decodificación no reproduce una pista cancelada
+  ---
+  duration_ms: 2.407926
+  type: 'test'
+  ...
+# Subtest: si falla la decodificación, el MP3 se reproduce por audio nativo
+ok 6 - si falla la decodificación, el MP3 se reproduce por audio nativo
+  ---
+  duration_ms: 1.2799
+  type: 'test'
+  ...
+# Subtest: el audio original de la huella contiene señal PCM audible, no silencio
+ok 7 - el audio original de la huella contiene señal PCM audible, no silencio
+  ---
+  duration_ms: 47.379738
+  type: 'test'
+  ...
+# Completo: won 169.50000000001017 3 100 [] [
+#   'correr',
+#   'rugir',
+#   'preparar_sismo',
+#   'golpear',
+#   'recuperar_sismo',
+#   'preparar_tronco',
+#   'rodar',
+#   'recuperar_tronco',
+#   'lanzar',
+#   'agotado',
+#   'retroceder',
+#   'huir'
+# ]
+# Subtest: Recorrido y jefe completos: 3 vidas, 100% cultivos, tres ladridos efectivos
+ok 8 - Recorrido y jefe completos: 3 vidas, 100% cultivos, tres ladridos efectivos
+  ---
+  duration_ms: 350.810566
+  type: 'test'
+  ...
+# Subtest: No actuar provoca derrota
+ok 9 - No actuar provoca derrota
+  ---
+  duration_ms: 32.285328
+  type: 'test'
+  ...
+# Subtest: Lobo ignorado realmente reduce cultivos
+ok 10 - Lobo ignorado realmente reduce cultivos
+  ---
+  duration_ms: 217.875608
+  type: 'test'
+  ...
+# Subtest: No puede ganar sin ladridos al oso agotado
+ok 11 - No puede ganar sin ladridos al oso agotado
+  ---
+  duration_ms: 136.682476
+  type: 'test'
+  ...
+# Subtest: Ladrido no sustituye salto del jabalí ni agachada del cuervo
+ok 12 - Ladrido no sustituye salto del jabalí ni agachada del cuervo
+  ---
+  duration_ms: 0.508621
+  type: 'test'
+  ...
+# Subtest: Carreta y molino decorativos, sin colisiones
+ok 13 - Carreta y molino decorativos, sin colisiones
+  ---
+  duration_ms: 1.912184
+  type: 'test'
+  ...
+# Subtest: Salto aumentado y aterrizaje
+ok 14 - Salto aumentado y aterrizaje
+  ---
+  duration_ms: 5.434817
+  type: 'test'
+  ...
+# Subtest: Caída en canal penaliza y recupera
+ok 15 - Caída en canal penaliza y recupera
+  ---
+  duration_ms: 5.121764
+  type: 'test'
+  ...
+# Subtest: Bark cooldown and boss attacks are directional and sequential
+ok 16 - Bark cooldown and boss attacks are directional and sequential
+  ---
+  duration_ms: 38.543769
+  type: 'test'
+  ...
+# Subtest: Los enemigos continúan su animación hasta salir del encuadre; no vuelven a causar daño
+ok 17 - Los enemigos continúan su animación hasta salir del encuadre; no vuelven a causar daño
+  ---
+  duration_ms: 3.032438
+  type: 'test'
+  ...
+# Subtest: Lobo ahuyentado se aleja por la derecha hasta estar completamente fuera de la pantalla
+ok 18 - Lobo ahuyentado se aleja por la derecha hasta estar completamente fuera de la pantalla
+  ---
+  duration_ms: 2.132319
+  type: 'test'
+  ...
+# Subtest: Oso mantiene distancia, anuncia cada ataque, y la señal de salto permite reacción humana
+ok 19 - Oso mantiene distancia, anuncia cada ataque, y la señal de salto permite reacción humana
+  ---
+  duration_ms: 29.282953
+  type: 'test'
+  ...
+# Subtest: todos los sprites y sus anclas existen; nuevas secuencias tienen fotogramas
+ok 20 - todos los sprites y sus anclas existen; nuevas secuencias tienen fotogramas
+  ---
+  duration_ms: 4.984341
+  type: 'test'
+  ...
+# Subtest: jabalí, cuervo y lobo ya están animados y en movimiento antes de aparecer
+ok 21 - jabalí, cuervo y lobo ya están animados y en movimiento antes de aparecer
+  ---
+  duration_ms: 2.900003
+  type: 'test'
+  ...
+# Subtest: cada enemigo ejecuta un ataque ofensivo, y al no responder causa exactamente una vida de daño
+ok 22 - cada enemigo ejecuta un ataque ofensivo, y al no responder causa exactamente una vida de daño
+  ---
+  duration_ms: 5.521974
+  type: 'test'
+  ...
+# Subtest: huesos recuperan una vida hasta tres, suman puntos cuando está completa y solo se recogen una vez
+ok 23 - huesos recuperan una vida hasta tres, suman puntos cuando está completa y solo se recogen una vez
+  ---
+  duration_ms: 0.918427
+  type: 'test'
+  ...
+# Subtest: el oso se reincorpora y corre mientras cada proyectil sigue visible; el reloj de la animación avanza
+ok 24 - el oso se reincorpora y corre mientras cada proyectil sigue visible; el reloj de la animación avanza
+  ---
+  duration_ms: 25.933006
+  type: 'test'
+  ...
+# Subtest: portada de pie, saludos alternados con calma, retorno al reposo
+ok 25 - portada de pie, saludos alternados con calma, retorno al reposo
+  ---
+  duration_ms: 2.553802
+  type: 'test'
+  ...
+# Subtest: victoria y derrota tienen secuencias completas y final estable
+ok 26 - victoria y derrota tienen secuencias completas y final estable
+  ---
+  duration_ms: 6.2909
+  type: 'test'
+  ...
+# Subtest: V4.2: la meta, el dueño y la cámara mantienen sus coordenadas al pasar a victoria
+ok 27 - V4.2: la meta, el dueño y la cámara mantienen sus coordenadas al pasar a victoria
+  ---
+  duration_ms: 1.071303
+  type: 'test'
+  ...
+# Subtest: V4.2: la portada no se congela durante varios segundos y el reencuentro termina sin salto
+ok 28 - V4.2: la portada no se congela durante varios segundos y el reencuentro termina sin salto
+  ---
+  duration_ms: 0.74801
+  type: 'test'
+  ...
+# Subtest: V4.2: dueño de espera y escena final comparten pivote, dimensiones y escala base
+ok 29 - V4.2: dueño de espera y escena final comparten pivote, dimensiones y escala base
+  ---
+  duration_ms: 0.451617
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 919.674752
